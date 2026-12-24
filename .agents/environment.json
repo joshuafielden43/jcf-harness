@@ -1,0 +1,3 @@
+{
+  "install": "mkdir -p \"$HOME/.gemini/config/plugins\" && ln -sfnT \"$(pwd)\" \"$HOME/.gemini/config/plugins/jcf-harness\" && python3 -c \"import ast, json, pathlib; [json.loads(pathlib.Path(p).read_text()) for p in ('plugin.json', 'hooks.json')]; [ast.parse(pathlib.Path(p).read_text()) for p in ('hooks/harness_guard.py', 'hooks/shell_lexer.py', 'hooks/telemetry.py')]\""
+}
