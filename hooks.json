@@ -1,0 +1,50 @@
+{
+  "jcf-harness": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 \"./hooks/harness_guard.py\" --antigravity",
+        "timeout": 15
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 \"./hooks/harness_guard.py\" --antigravity",
+        "timeout": 15
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|read_file|view_file|edit_file|replace_file_content|multi_replace_file_content|write_file|write_to_file|invoke_subagent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"./hooks/harness_guard.py\" --antigravity",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "run_command|read_file|view_file|edit_file|replace_file_content|multi_replace_file_content|write_file|write_to_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"./hooks/harness_guard.py\" --antigravity",
+            "timeout": 90
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 \"./hooks/harness_guard.py\" --antigravity",
+        "timeout": 15
+      }
+    ]
+  }
+}

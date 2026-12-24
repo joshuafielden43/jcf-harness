@@ -1,0 +1,11 @@
+{
+  "name": "jcf-harness",
+  "version": "1.13.0",
+  "displayName": "JCF Deterministic Harness",
+  "description": "Deterministic guardrails for local and cloud/web Claude Code sessions: AST shell-shape enforcement, subagent concurrency & Sonnet worker pinning, anti-rule-override inoculation, cross-workspace fence, test-count ratchet, self-healing protected-file guard, and turn-end truth receipts.",
+  "author": {
+    "name": "Joshua Fielden"
+  },
+  "license": "MIT",
+  "outputStyles": "./output-styles/"
+}
