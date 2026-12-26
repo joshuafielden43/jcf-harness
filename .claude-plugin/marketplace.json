@@ -1,0 +1,14 @@
+{
+  "name": "jcf-harness-marketplace",
+  "owner": {
+    "name": "Joshua Fielden"
+  },
+  "plugins": [
+    {
+      "name": "jcf-harness",
+      "version": "1.27.0",
+      "description": "Deterministic guardrails for local and cloud/web Claude Code sessions: AST shell-shape enforcement, subagent concurrency & Sonnet worker pinning, anti-rule-override inoculation, cross-workspace fence, test-count ratchet, self-healing protected-file guard, and turn-end truth receipts.",
+      "source": "./"
+    }
+  ]
+}
