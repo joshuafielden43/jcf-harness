@@ -1,0 +1,14 @@
+{
+  "name": "jcf-harness-marketplace",
+  "owner": {
+    "name": "Joshua Fielden"
+  },
+  "plugins": [
+    {
+      "name": "jcf-harness",
+      "version": "1.63.0",
+      "description": "Effect-based command safety, owner-approved acceptance-file integrity, and boundary protection for local and cloud coding agents.",
+      "source": "./"
+    }
+  ]
+}

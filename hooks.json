@@ -1,0 +1,17 @@
+{
+  "jcf-harness": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"./hooks/harness_guard.py\" --antigravity",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
