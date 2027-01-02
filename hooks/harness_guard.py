@@ -209,6 +209,7 @@ def _apply_patch_paths(patch: str) -> list[str]:
 
 
 CLOUD_PROJECT_ROOT = Path("/mnt/project-files")
+CLOUD_ATTACH_ROOT = Path("/mnt/attach/project-files")
 
 
 def _resolve_extra_scopes(
@@ -221,10 +222,10 @@ def _resolve_extra_scopes(
     extras: list[command_effects.WorkspaceScope] = []
     # Keep the cloud mount a workspace boundary, never a temporary directory.
     # A symlink must not grant access to a different tree.
-    if (CLOUD_PROJECT_ROOT not in seen
-            and CLOUD_PROJECT_ROOT.resolve(strict=False) == CLOUD_PROJECT_ROOT):
-        seen.add(CLOUD_PROJECT_ROOT)
-        extras.append(command_effects.WorkspaceScope(root=CLOUD_PROJECT_ROOT))
+    for root in (CLOUD_PROJECT_ROOT, CLOUD_ATTACH_ROOT):
+        if root not in seen and root.resolve(strict=False) == root:
+            seen.add(root)
+            extras.append(command_effects.WorkspaceScope(root=root))
     for item in raw_roots:
         if not isinstance(item, str) or not item.strip():
             continue

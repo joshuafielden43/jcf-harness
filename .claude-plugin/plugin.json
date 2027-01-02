@@ -1,6 +1,6 @@
 {
   "name": "jcf-harness",
-  "version": "1.63.0",
+  "version": "1.64.0",
   "displayName": "JCF Deterministic Harness",
   "description": "Effect-based command safety, owner-approved acceptance-file integrity, and boundary protection for local and cloud coding agents.",
   "author": {

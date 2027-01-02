@@ -1,4 +1,4 @@
-# JCF Deterministic Harness (`v1.63.0`)
+# JCF Deterministic Harness (`v1.64.0`)
 
 Auto-published from `jcf-hooks` for both **Claude Code / claude.ai** and **Antigravity (local + Hosted Remote Agents)**.
 
